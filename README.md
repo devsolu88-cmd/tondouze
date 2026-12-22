@@ -1,4 +1,4 @@
-﻿# XL-005 Hair Remover — Landing Page
+# XL-005 Hair Remover — Landing Page
 
 صفحة هبوط كاملة وسريعة ومتجاوبة لمنتج **XL-005 Hair Remover**، مبنية بـ HTML5 / CSS3 / Vanilla JavaScript فقط.
 الطلبات كتحفظ فـ Google Sheets عبر Google Apps Script Web App.
